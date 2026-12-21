@@ -6,9 +6,9 @@
 
 <p align="center">
   <a href="https://cpscode.com.br"><img src="https://img.shields.io/badge/CPSCODE-cpscode.com.br-06B6D4?style=for-the-badge&labelColor=0A1326" alt="CPSCODE" /></a>
-  <a href="https://vision.cpscode.com.br"><img src="https://img.shields.io/badge/CPS_VISION-vision.cpscode.com.br-3B82F6?style=for-the-badge&labelColor=0A1326" alt="CPS Vision" /></a>
+  <a href="https://vision.cpscode.com.br"><img src="https://img.shields.io/badge/CPS_VISION-Acessar-3B82F6?style=for-the-badge&labelColor=0A1326" alt="CPS Vision" /></a>
   <a href="https://ondeta.app"><img src="https://img.shields.io/badge/ONDE_T%C3%81%3F-ondeta.app-0EA5E9?style=for-the-badge&labelColor=0A1326" alt="Onde Tá?" /></a>
-  <a href="https://www.linkedin.com/in/bruno-campos-015606240/"><img src="https://img.shields.io/badge/LINKEDIN-Bruno_Campos-0A66C2?style=for-the-badge&labelColor=0A1326" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/bruno-campos-015606240/"><img src="https://img.shields.io/badge/LINKEDIN-Conectar-0A66C2?style=for-the-badge&labelColor=0A1326" alt="LinkedIn" /></a>
 </p>
 
 <br />
@@ -19,7 +19,7 @@
 
 Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https://cpscode.com.br)** (Matão–SP, atuando remotamente para todo o Brasil). Construo **sistemas sob medida, plataformas SaaS, automações de processos e agentes de Inteligência Artificial** focados em resolver problemas operacionais reais — integrando o que as empresas já usam e eliminando trabalho manual.
 
-> 🇺🇸 **English Summary:** Full-Stack Engineer & Founder at **[CPSCODE](https://cpscode.com.br)** (Brazil). I design and ship custom web systems, SaaS products, workflow automations, and applied AI solutions (LLMs, computer vision & WhatsApp assistants) built for measurable business impact.
+> 🌐 **English Summary:** Full-Stack Engineer & Founder at **[CPSCODE](https://cpscode.com.br)** (Brazil). I design and ship custom web systems, SaaS products, workflow automations, and applied AI solutions (LLMs, computer vision & WhatsApp assistants) built for measurable business impact.
 
 <br />
 
@@ -139,11 +139,11 @@ Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https:/
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Google_Gemini-06B6D4?style=for-the-badge&labelColor=0A1326" alt="Google Gemini AI" />
-  <img src="https://img.shields.io/badge/AUTOMATION-n8n_Workflows-3B82F6?style=for-the-badge&labelColor=0A1326" alt="n8n Workflows" />
+  <img src="https://img.shields.io/badge/AI-Gemini-06B6D4?style=for-the-badge&labelColor=0A1326" alt="Google Gemini AI" />
+  <img src="https://img.shields.io/badge/AUTOMATION-n8n-3B82F6?style=for-the-badge&labelColor=0A1326" alt="n8n Workflows" />
   <img src="https://img.shields.io/badge/WHATSAPP-Evolution_%2F_Uazapi-0EA5E9?style=for-the-badge&labelColor=0A1326" alt="WhatsApp APIs" />
-  <img src="https://img.shields.io/badge/UI-ShadCN_%26_Radix-1D4ED8?style=for-the-badge&labelColor=0A1326" alt="ShadCN UI & Radix" />
-  <img src="https://img.shields.io/badge/MOTION-Framer_Motion-22D3EE?style=for-the-badge&labelColor=0A1326" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/UI-ShadCN-1D4ED8?style=for-the-badge&labelColor=0A1326" alt="ShadCN UI & Radix" />
+  <img src="https://img.shields.io/badge/MOTION-Framer-22D3EE?style=for-the-badge&labelColor=0A1326" alt="Framer Motion" />
 </p>
 
 <br />
