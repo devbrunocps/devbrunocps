@@ -8,13 +8,14 @@
   <a href="https://cpscode.com.br"><img src="https://img.shields.io/badge/CPSCODE-cpscode.com.br-06B6D4?style=for-the-badge&labelColor=0A1326" alt="CPSCODE" /></a>
   <a href="https://vision.cpscode.com.br"><img src="https://img.shields.io/badge/CPS_VISION-vision.cpscode.com.br-3B82F6?style=for-the-badge&labelColor=0A1326" alt="CPS Vision" /></a>
   <a href="https://ondeta.app"><img src="https://img.shields.io/badge/ONDE_T%C3%81%3F-ondeta.app-0EA5E9?style=for-the-badge&labelColor=0A1326" alt="Onde Tá?" /></a>
-  <a href="https://brunocampos.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-brunocampos.vercel.app-22D3EE?style=for-the-badge&labelColor=0A1326" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/bruno-campos-015606240/"><img src="https://img.shields.io/badge/LINKEDIN-Bruno_Campos-0A66C2?style=for-the-badge&labelColor=0A1326" alt="LinkedIn" /></a>
 </p>
 
 <br />
 
-### 👋 Sobre mim · About Me
+<p align="center">
+  <img src="./assets/sec-about.svg" alt="Sobre mim · About Me" width="100%" />
+</p>
 
 Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https://cpscode.com.br)** (Matão–SP, atuando remotamente para todo o Brasil). Construo **sistemas sob medida, plataformas SaaS, automações de processos e agentes de Inteligência Artificial** focados em resolver problemas operacionais reais — integrando o que as empresas já usam e eliminando trabalho manual.
 
@@ -29,10 +30,8 @@ Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https:/
 <br />
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
+  <img src="./assets/sec-projects.svg" alt="Produtos & Projetos em Destaque · Featured Ecosystem" width="100%" />
 </p>
-
-### 🚀 Produtos & Projetos em Destaque · Featured Ecosystem
 
 > Parte dos meus sistemas comerciais e produtos SaaS vive em **repositórios privados**, mas abaixo está um panorama dos principais projetos em produção e código aberto.
 
@@ -125,18 +124,15 @@ Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https:/
 <p align="center">
   <sub>
     <b>Outros projetos em desenvolvimento / privados:</b>
-    <code>studio-bc</code> · <code>real-life-matao</code> ·
-    <a href="https://github.com/devbrunocps/brunocampos"><code>brunocampos</code> (Portfólio 3D com Spline)</a>
+    <code>studio-bc</code> · <code>real-life-matao</code>
   </sub>
 </p>
 
 <br />
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
+  <img src="./assets/sec-stack.svg" alt="Stack Tecnológica · Tech Stack" width="100%" />
 </p>
-
-### ⚡ Stack Tecnológica · Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,nodejs,supabase,postgres,firebase,python,cs,electron,vercel,docker,git,github,vscode&perline=9&theme=dark" alt="Tech Stack: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Vite, Node.js, Supabase, PostgreSQL, Firebase, Python, C#, Electron, Vercel, Docker, Git, GitHub, VS Code" />
@@ -153,17 +149,16 @@ Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https:/
 <br />
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
+  <img src="./assets/sec-connect.svg" alt="Vamos construir algo juntos? · Let's Connect" width="100%" />
 </p>
 
-### 🤝 Vamos construir algo juntos? · Let's Connect
-
-Quer tirar do papel um **sistema sob medida, SaaS, automação ou solução com IA** — ou trocar ideia sobre engenharia de software?
+<p align="center">
+  Quer tirar do papel um <b>sistema sob medida, SaaS, automação ou solução com IA</b> — ou trocar ideia sobre engenharia de software?
+</p>
 
 <p align="center">
   <a href="https://cpscode.com.br"><img src="https://img.shields.io/badge/Site_CPSCODE-cpscode.com.br-06B6D4?style=for-the-badge&labelColor=0A1326" alt="Site CPSCODE" /></a>
   <a href="https://www.linkedin.com/in/bruno-campos-015606240/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&labelColor=0A1326" alt="LinkedIn" /></a>
-  <a href="https://brunocampos.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Explorar-3B82F6?style=for-the-badge&labelColor=0A1326" alt="Portfólio" /></a>
 </p>
 
 <br />
