@@ -17,9 +17,19 @@
   <img src="./assets/sec-about.svg" alt="Sobre mim · About Me" width="100%" />
 </p>
 
-Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https://cpscode.com.br)** (Matão–SP, atuando remotamente para todo o Brasil). Construo **sistemas sob medida, plataformas SaaS, automações de processos e agentes de Inteligência Artificial** focados em resolver problemas operacionais reais — integrando o que as empresas já usam e eliminando trabalho manual.
+Sou **Bruno Campos**, Desenvolvedor Full Stack formado em **Análise e Desenvolvimento de Sistemas (UNIP)**, Técnico em Informática (**ETEC**) e Fundador da **[CPSCODE](https://cpscode.com.br)** (Matão–SP, atuando remotamente para todo o Brasil). Tenho experiência prática em **sistemas corporativos e produtos digitais** — atuando da concepção e levantamento de requisitos à arquitetura, APIs REST, integrações com **SAP**, autenticação, fluxos de aprovação multi-idioma, testes automatizados e **soluções com Inteligência Artificial**.
 
-> 🌐 **English Summary:** Full-Stack Engineer & Founder at **[CPSCODE](https://cpscode.com.br)** (Brazil). I design and ship custom web systems, SaaS products, workflow automations, and applied AI solutions (LLMs, computer vision & WhatsApp assistants) built for measurable business impact.
+> 🌐 **English Summary:** Full-Stack Engineer & Founder at **[CPSCODE](https://cpscode.com.br)** (Brazil), holding a degree in Systems Analysis & Development (UNIP). Experienced in enterprise web systems (React, Next.js, TypeScript, Node.js, REST APIs, SAP integrations, multi-language approval workflows) as well as SaaS products, workflow automations, and applied AI.
+
+<br />
+
+<p align="center">
+  <img src="./assets/sec-experience.svg" alt="Experiência & Formação · Experience & Education" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/experience.svg" alt="Experiência Profissional: E2A / Artevisa – Predilecta, CPSCode Solutions, Grupo Fazolli, Grupo Predilecta / RDV e Formação Acadêmica (UNIP e ETEC)" width="100%" />
+</p>
 
 <br />
 
@@ -33,7 +43,7 @@ Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https:/
   <img src="./assets/sec-projects.svg" alt="Produtos & Projetos em Destaque · Featured Ecosystem" width="100%" />
 </p>
 
-> Parte dos meus sistemas comerciais e produtos SaaS vive em **repositórios privados**, mas abaixo está um panorama dos principais projetos em produção e código aberto.
+> Parte dos meus sistemas corporativos, projetos comerciais e SaaS vive em **repositórios privados**, mas abaixo está um panorama dos principais produtos em produção e código aberto.
 
 <table width="100%">
   <tr>
@@ -73,9 +83,9 @@ Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https:/
         <img src="https://img.shields.io/badge/LIVE-ondeta.app-06B6D4?style=flat-square&labelColor=0A1326" alt="Live" />
         <img src="https://img.shields.io/badge/REPO-Privado_(ondeta--web)-1E293B?style=flat-square&labelColor=0A1326" alt="Privado" />
       </p>
-      <p>Aplicação web regional voltada à <b>descoberta local</b>, conectando pessoas, negócios e serviços de forma rápida e intuitiva.</p>
-      <p><sub><i>Regional web app designed for fast local discovery and community connection.</i></sub></p>
-      <p><code>Web Platform</code> <code>Full-Stack</code> <code>Produto Próprio</code></p>
+      <p>Plataforma web que conecta pessoas, estabelecimentos e eventos — com <b>Google Maps APIs</b>, pagamentos via <b>Pagar.me</b>, venda/emissão de <b>ingressos com QR Code</b> e agendamentos.</p>
+      <p><sub><i>Full-stack platform connecting people, venues, and events with Google Maps, Pagar.me checkout, QR tickets, and bookings.</i></sub></p>
+      <p><code>Next.js</code> <code>Node.js</code> <code>Firebase</code> <code>Pagar.me</code> <code>Google Maps</code></p>
       <p>
         <a href="https://ondeta.app"><b>Acessar ondeta.app ↗</b></a>
       </p>
@@ -135,15 +145,17 @@ Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https:/
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,nodejs,supabase,postgres,firebase,python,cs,electron,vercel,docker,git,github,vscode&perline=9&theme=dark" alt="Tech Stack: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Vite, Node.js, Supabase, PostgreSQL, Firebase, Python, C#, Electron, Vercel, Docker, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,vite,nodejs,express,nestjs,supabase,firebase,postgres,mysql,python,electron,docker,git,github&perline=9&theme=dark" alt="Tech Stack: Next.js, React, TypeScript, JavaScript, Tailwind CSS, Vite, Node.js, Express, NestJS, Supabase, Firebase, PostgreSQL, MySQL, Python, Electron, Docker, Git, GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Gemini-06B6D4?style=for-the-badge&labelColor=0A1326" alt="Google Gemini AI" />
-  <img src="https://img.shields.io/badge/AUTOMATION-n8n-3B82F6?style=for-the-badge&labelColor=0A1326" alt="n8n Workflows" />
-  <img src="https://img.shields.io/badge/WHATSAPP-Evolution_%2F_Uazapi-0EA5E9?style=for-the-badge&labelColor=0A1326" alt="WhatsApp APIs" />
-  <img src="https://img.shields.io/badge/UI-ShadCN-1D4ED8?style=for-the-badge&labelColor=0A1326" alt="ShadCN UI & Radix" />
-  <img src="https://img.shields.io/badge/MOTION-Framer-22D3EE?style=for-the-badge&labelColor=0A1326" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/AI-Google_Gemini-06B6D4?style=for-the-badge&labelColor=0A1326" alt="Google Gemini AI" />
+  <img src="https://img.shields.io/badge/INTEGRATION-SAP-3B82F6?style=for-the-badge&labelColor=0A1326" alt="SAP Integration" />
+  <img src="https://img.shields.io/badge/AUTOMATION-n8n-0EA5E9?style=for-the-badge&labelColor=0A1326" alt="n8n Workflows" />
+  <br />
+  <img src="https://img.shields.io/badge/PAYMENTS-Pagar.me-1D4ED8?style=for-the-badge&labelColor=0A1326" alt="Pagar.me" />
+  <img src="https://img.shields.io/badge/MAPS-Google_Maps_API-22D3EE?style=for-the-badge&labelColor=0A1326" alt="Google Maps API" />
+  <img src="https://img.shields.io/badge/UI-ShadCN_%26_Framer-06B6D4?style=for-the-badge&labelColor=0A1326" alt="ShadCN & Framer Motion" />
 </p>
 
 <br />
@@ -159,6 +171,7 @@ Sou **Bruno Campos**, Desenvolvedor Full-Stack e Fundador da **[CPSCODE](https:/
 <p align="center">
   <a href="https://cpscode.com.br"><img src="https://img.shields.io/badge/Site_CPSCODE-cpscode.com.br-06B6D4?style=for-the-badge&labelColor=0A1326" alt="Site CPSCODE" /></a>
   <a href="https://www.linkedin.com/in/bruno-campos-015606240/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&labelColor=0A1326" alt="LinkedIn" /></a>
+  <a href="mailto:devbrunocps@gmail.com"><img src="https://img.shields.io/badge/E--mail-devbrunocps%40gmail.com-3B82F6?style=for-the-badge&labelColor=0A1326" alt="E-mail" /></a>
 </p>
 
 <br />
