@@ -1,0 +1,64 @@
+<svg width="1200" height="184" viewBox="0 0 1200 184" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pilares de Engenharia: Sistemas Sob Medida e SaaS, Inteligência Artificial Aplicada, Automações e Integrações">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="384" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071020"/>
+      <stop offset="100%" stop-color="#0B172B"/>
+    </linearGradient>
+    <linearGradient id="borderCyan" x1="0" y1="0" x2="384" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="borderBlue" x1="0" y1="0" x2="384" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="borderTeal" x1="0" y1="0" x2="384" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+  </style>
+
+  <!-- CARD 1: Sistemas & SaaS -->
+  <g transform="translate(0, 0)">
+    <rect x="0.75" y="0.75" width="382.5" height="182.5" rx="16" fill="url(#cardBg)" stroke="url(#borderCyan)" stroke-width="1.4"/>
+    <rect x="24" y="22" width="38" height="38" rx="10" fill="#0E253B" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <path d="M 38 37 L 33 41 L 38 45 M 48 37 L 53 41 L 48 45 M 44.5 35 L 41.5 47" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="38" class="mono" font-size="11" font-weight="600" fill="#22D3EE" letter-spacing="1.1">01 · FULL-STACK &amp; SAAS</text>
+    <text x="74" y="56" class="sans" font-size="12" fill="#64748B">Custom Software &amp; Platforms</text>
+
+    <text x="24" y="96" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Sistemas Sob Medida &amp; SaaS</text>
+    <text x="24" y="126" class="sans" font-size="13.5" fill="#94A3B8">Aplicações web rápidas e escaláveis com</text>
+    <text x="24" y="148" class="sans" font-size="13.5" fill="#94A3B8">Next.js, React, TypeScript e Supabase.</text>
+  </g>
+
+  <!-- CARD 2: IA Aplicada -->
+  <g transform="translate(408, 0)">
+    <rect x="0.75" y="0.75" width="382.5" height="182.5" rx="16" fill="url(#cardBg)" stroke="url(#borderBlue)" stroke-width="1.4"/>
+    <rect x="24" y="22" width="38" height="38" rx="10" fill="#102342" stroke="#3B82F6" stroke-opacity="0.5"/>
+    <path d="M 43 31 L 45.2 38.8 L 53 41 L 45.2 43.2 L 43 51 L 40.8 43.2 L 33 41 L 40.8 38.8 Z" fill="#60A5FA"/>
+    <text x="74" y="38" class="mono" font-size="11" font-weight="600" fill="#60A5FA" letter-spacing="1.1">02 · APPLIED AI &amp; VISION</text>
+    <text x="74" y="56" class="sans" font-size="12" fill="#64748B">AI Agents &amp; Computer Vision</text>
+
+    <text x="24" y="96" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">IA Aplicada &amp; Visão Computacional</text>
+    <text x="24" y="126" class="sans" font-size="13.5" fill="#94A3B8">Agentes com Gemini AI, análise de vídeo</text>
+    <text x="24" y="148" class="sans" font-size="13.5" fill="#94A3B8">e atendimento inteligente via WhatsApp.</text>
+  </g>
+
+  <!-- CARD 3: Automação & APIs -->
+  <g transform="translate(816, 0)">
+    <rect x="0.75" y="0.75" width="382.5" height="182.5" rx="16" fill="url(#cardBg)" stroke="url(#borderTeal)" stroke-width="1.4"/>
+    <rect x="24" y="22" width="38" height="38" rx="10" fill="#0C2634" stroke="#2DD4BF" stroke-opacity="0.45"/>
+    <path d="M 44 31 L 35 42.5 H 42.5 L 41.5 51 L 51 39.5 H 43.5 L 44 31 Z" fill="#2DD4BF"/>
+    <text x="74" y="38" class="mono" font-size="11" font-weight="600" fill="#2DD4BF" letter-spacing="1.1">03 · AUTOMATION &amp; APIS</text>
+    <text x="74" y="56" class="sans" font-size="12" fill="#64748B">Workflows &amp; Integrations</text>
+
+    <text x="24" y="96" class="sans" font-size="17" font-weight="700" fill="#F8FAFC">Automações &amp; Integrações</text>
+    <text x="24" y="126" class="sans" font-size="13.5" fill="#94A3B8">Fluxos com n8n, APIs, pagamentos e ERPs</text>
+    <text x="24" y="148" class="sans" font-size="13.5" fill="#94A3B8">para eliminar trabalho manual repetitivo.</text>
+  </g>
+</svg>

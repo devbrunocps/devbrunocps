@@ -1,0 +1,149 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bruno Campos - Founder @ CPSCODE | Full-Stack Engineer and AI Systems">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="52%" stop-color="#0A1326"/>
+      <stop offset="100%" stop-color="#060D1D"/>
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 65) rotate(135) scale(460 280)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(190 295) rotate(-20) scale(440 220)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentText" x1="64" y1="160" x2="540" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <linearGradient id="topLine" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#3B82F6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cardStroke" x1="760" y1="44" x2="1140" y2="276" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="outerStroke" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#0E7490" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1E3A5F" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.1" fill="#38BDF8" fill-opacity="0.14"/>
+    </pattern>
+
+    <clipPath id="roundedCanvas">
+      <rect width="1200" height="320" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    .cursor { animation: blinkCursor 1.1s step-end infinite; }
+  </style>
+
+  <g clip-path="url(#roundedCanvas)">
+    <!-- Base dark background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#techGrid)"/>
+    <rect width="1200" height="320" fill="url(#cyanGlow)"/>
+    <rect width="1200" height="320" fill="url(#blueGlow)"/>
+
+    <!-- Decorative subtle circuit arcs -->
+    <path d="M 670 320 C 710 245, 735 160, 760 0" stroke="#0EA5E9" stroke-opacity="0.11" stroke-width="1.2" fill="none"/>
+    <path d="M 700 320 C 745 235, 765 145, 800 0" stroke="#22D3EE" stroke-opacity="0.07" stroke-width="1" fill="none"/>
+
+    <!-- Top glowing accent hairline -->
+    <rect x="120" y="0" width="960" height="2.5" fill="url(#topLine)"/>
+
+    <!-- LEFT CONTENT -->
+    <!-- Status Badge -->
+    <rect x="64" y="52" width="268" height="30" rx="15" fill="#0B192E" stroke="#164E63" stroke-width="1.2"/>
+    <circle cx="82" cy="67" r="4.5" fill="#22D3EE" class="pulse"/>
+    <circle cx="82" cy="67" r="8" fill="#22D3EE" fill-opacity="0.16"/>
+    <text x="97" y="71.5" class="mono" font-size="11.5" font-weight="600" fill="#7DD3FC" letter-spacing="1.1">FOUNDER @ CPSCODE&#160;&#160;·&#160;&#160;BR</text>
+
+    <!-- Main Title -->
+    <text x="64" y="138" class="sans" font-size="54" font-weight="800" fill="#F8FAFC" letter-spacing="-1.2">Bruno Campos<tspan fill="#22D3EE">.</tspan></text>
+
+    <!-- Role Subtitle -->
+    <text x="64" y="176" class="sans" font-size="21.5" font-weight="600" fill="url(#accentText)">Full-Stack Engineer &amp; AI Systems Architect</text>
+
+    <!-- Bilingual Value Prop -->
+    <text x="64" y="210" class="sans" font-size="15.5" font-weight="400" fill="#94A3B8">Sistemas sob medida, SaaS, automações e IA aplicada a negócios reais</text>
+
+    <!-- Tech Focus Pills -->
+    <g transform="translate(64, 240)">
+      <rect x="0" y="0" width="122" height="32" rx="9" fill="#0C192E" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="17" cy="16" r="3.5" fill="#22D3EE"/>
+      <text x="29" y="20.5" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">Full-Stack</text>
+
+      <rect x="134" y="0" width="132" height="32" rx="9" fill="#0C192E" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="151" cy="16" r="3.5" fill="#3B82F6"/>
+      <text x="163" y="20.5" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">AI &amp; Vision</text>
+
+      <rect x="278" y="0" width="124" height="32" rx="9" fill="#0C192E" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="295" cy="16" r="3.5" fill="#38BDF8"/>
+      <text x="307" y="20.5" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">Automation</text>
+
+      <rect x="414" y="0" width="132" height="32" rx="9" fill="#0C192E" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="431" cy="16" r="3.5" fill="#2DD4BF"/>
+      <text x="443" y="20.5" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">SaaS &amp; APIs</text>
+    </g>
+
+    <!-- RIGHT CODE CARD -->
+    <g>
+      <!-- Soft backdrop glow -->
+      <rect x="756" y="42" width="386" height="236" rx="16" fill="#06B6D4" fill-opacity="0.06"/>
+      <!-- Card container -->
+      <rect x="760" y="46" width="378" height="228" rx="14" fill="#071020" fill-opacity="0.92" stroke="url(#cardStroke)" stroke-width="1.2"/>
+      <!-- Header bar -->
+      <path d="M 760 60 C 760 52.27 766.27 46 774 46 L 1124 46 C 1131.73 46 1138 52.27 1138 60 L 1138 80 L 760 80 Z" fill="#0C192F"/>
+      <line x1="760" y1="80" x2="1138" y2="80" stroke="#1E3A5F" stroke-opacity="0.7" stroke-width="1"/>
+      <!-- Window dots -->
+      <circle cx="782" cy="63" r="4.5" fill="#334155"/>
+      <circle cx="798" cy="63" r="4.5" fill="#1E40AF"/>
+      <circle cx="814" cy="63" r="4.5" fill="#06B6D4"/>
+      <text x="1120" y="67" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">devbrunocps.ts</text>
+
+      <!-- Code Lines (explicit x indentation for universal SVG rendering) -->
+      <text x="784" y="109" class="mono" font-size="12.8" fill="#60A5FA">const <tspan fill="#F8FAFC">bruno</tspan> <tspan fill="#64748B">=</tspan> <tspan fill="#94A3B8">{</tspan></text>
+      <text x="802" y="133" class="mono" font-size="12.8" fill="#7DD3FC">role<tspan fill="#64748B">:</tspan> <tspan fill="#34D399">"Founder &amp; Tech Lead"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="802" y="157" class="mono" font-size="12.8" fill="#7DD3FC">company<tspan fill="#64748B">:</tspan> <tspan fill="#34D399">"CPSCODE"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="802" y="181" class="mono" font-size="12.8" fill="#7DD3FC">stack<tspan fill="#64748B">:</tspan> <tspan fill="#94A3B8">[</tspan><tspan fill="#38BDF8">"Next.js"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#38BDF8">"TS"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#38BDF8">"Supabase"</tspan><tspan fill="#94A3B8">]</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="802" y="205" class="mono" font-size="12.8" fill="#7DD3FC">ai<tspan fill="#64748B">:</tspan> <tspan fill="#94A3B8">[</tspan><tspan fill="#22D3EE">"Gemini"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#22D3EE">"Vision"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#22D3EE">"n8n"</tspan><tspan fill="#94A3B8">]</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="802" y="229" class="mono" font-size="12.8" fill="#7DD3FC">web<tspan fill="#64748B">:</tspan> <tspan fill="#34D399">"cpscode.com.br"</tspan></text>
+      <text x="784" y="253" class="mono" font-size="12.8" fill="#94A3B8">};</text>
+      <rect x="804" y="241" width="7.5" height="14" rx="1.5" fill="#22D3EE" class="cursor"/>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.5" stroke="url(#outerStroke)" stroke-width="1.5" fill="none"/>
+</svg>
